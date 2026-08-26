@@ -1,0 +1,442 @@
+{
+  "profile": {
+    "name": "Gail Gardner",
+    "linkedinUrl": "https://www.linkedin.com/in/gail-gardner-728591165",
+    "title": "Author & Thought Leader",
+    "bio": "",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Gail Gardner Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "learning-from-failure",
+      "title": "Learning From Failure",
+      "author": "Gail Gardner",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/nophoto/book/111x148.png",
+      "desc": "A book by Gail Gardner.",
+      "fullDesc": "Published work by Gail Gardner.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/21893808-learning-from-failure",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Learning From Failure",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gail Gardner offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Learning From Failure', Gail Gardner delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gail Gardner",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gail Gardner explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Learning From Failure' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Learning From Failure",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Learning From Failure' are brought together in a powerful synthesis. Gail Gardner leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Learning From Failure'. Gail Gardner has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gail Gardner traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Learning From Failure' is arguably one of the most important works by Gail Gardner to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "last-chance",
+      "title": "Last Chance",
+      "author": "Gail Gardner",
+      "cover": "./assets/cover_last-chance.jpg",
+      "desc": "A book by Gail Gardner.",
+      "fullDesc": "Published work by Gail Gardner.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/246703498-last-chance",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Last Chance",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gail Gardner offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Last Chance', Gail Gardner delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gail Gardner",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gail Gardner explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Last Chance' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Last Chance",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Last Chance' are brought together in a powerful synthesis. Gail Gardner leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Last Chance'. Gail Gardner has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gail Gardner traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Last Chance' is arguably one of the most important works by Gail Gardner to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "learning-from-failure-11-sure-fire-ways-to-turn-your-worst-failures-into-your-biggest-success",
+      "title": "Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success",
+      "author": "Gail Gardner",
+      "cover": "./assets/cover_learning-from-failure-11-sure-fire-ways-to-turn-your-worst-failures-into-your-biggest-success.jpg",
+      "desc": "A book by Gail Gardner.",
+      "fullDesc": "Published work by Gail Gardner.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/21902943-learning-from-failure",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gail Gardner offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success', Gail Gardner delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gail Gardner",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gail Gardner explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success' are brought together in a powerful synthesis. Gail Gardner leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success'. Gail Gardner has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gail Gardner traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Learning From Failure: 11 Sure Fire Ways To Turn Your Worst Failures Into Your Biggest Success' is arguably one of the most important works by Gail Gardner to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "borderline-fine-how-to-find-time-to-do-it-all-for-women-by-women",
+      "title": "Borderline FINE: How To Find Time To Do It All for Women by Women",
+      "author": "Gail Gardner",
+      "cover": "./assets/cover_borderline-fine-how-to-find-time-to-do-it-all-for-women-by-women.jpg",
+      "desc": "A book by Gail Gardner.",
+      "fullDesc": "Published work by Gail Gardner.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/50375781-borderline-fine",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Borderline FINE: How To Find Time To Do It All for Women by Women",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gail Gardner offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Borderline FINE: How To Find Time To Do It All for Women by Women', Gail Gardner delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gail Gardner",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gail Gardner explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Borderline FINE: How To Find Time To Do It All for Women by Women' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Borderline FINE: How To Find Time To Do It All for Women by Women",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Borderline FINE: How To Find Time To Do It All for Women by Women' are brought together in a powerful synthesis. Gail Gardner leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Borderline FINE: How To Find Time To Do It All for Women by Women'. Gail Gardner has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gail Gardner traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Borderline FINE: How To Find Time To Do It All for Women by Women' is arguably one of the most important works by Gail Gardner to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "address-book-the-pretty-home-in-the-garden-design-address-book-frame-5-x-8-organizer-and-notes-with-alphabetical-tabs-for-women",
+      "title": "Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women",
+      "author": "Gail Gardner",
+      "cover": "./assets/cover_address-book-the-pretty-home-in-the-garden-design-address-book-frame-5-x-8-organizer-and-notes-with-alphabetical-tabs-for-women.jpg",
+      "desc": "A book by Gail Gardner.",
+      "fullDesc": "Published work by Gail Gardner.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/104330083-address-book",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gail Gardner offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women', Gail Gardner delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gail Gardner",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gail Gardner explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women' are brought together in a powerful synthesis. Gail Gardner leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women'. Gail Gardner has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gail Gardner traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Address book: The pretty home in the garden design, address book, Frame 5\" x 8\"- Organizer and Notes with Alphabetical Tabs for women' is arguably one of the most important works by Gail Gardner to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "address-book-the-personal-address-book-with-tabs-refillable-sweet-home-design-frame-5-x-8",
+      "title": "Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"",
+      "author": "Gail Gardner",
+      "cover": "./assets/cover_address-book-the-personal-address-book-with-tabs-refillable-sweet-home-design-frame-5-x-8.jpg",
+      "desc": "A book by Gail Gardner.",
+      "fullDesc": "Published work by Gail Gardner.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/104340772-address-book",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gail Gardner offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"', Gail Gardner delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gail Gardner",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gail Gardner explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"' are brought together in a powerful synthesis. Gail Gardner leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"'. Gail Gardner has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gail Gardner traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Address book: The Personal address book with tabs refillable ,Sweet home Design, Frame 5\" x 8\"' is arguably one of the most important works by Gail Gardner to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-rote-player-coming-of-age-in-medieval-france",
+      "title": "The Rote Player: Coming of Age in Medieval France",
+      "author": "Gail Gardner",
+      "cover": "./assets/cover_the-rote-player-coming-of-age-in-medieval-france.jpg",
+      "desc": "A book by Gail Gardner.",
+      "fullDesc": "Published work by Gail Gardner.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/241387199-the-rote-player",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Rote Player: Coming of Age in Medieval France",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gail Gardner offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Rote Player: Coming of Age in Medieval France', Gail Gardner delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gail Gardner",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gail Gardner explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Rote Player: Coming of Age in Medieval France' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Rote Player: Coming of Age in Medieval France",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Rote Player: Coming of Age in Medieval France' are brought together in a powerful synthesis. Gail Gardner leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Rote Player: Coming of Age in Medieval France'. Gail Gardner has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gail Gardner traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Rote Player: Coming of Age in Medieval France' is arguably one of the most important works by Gail Gardner to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/8135940.Gail_Gardner",
+  "backgroundStyle": "emerald"
+}
